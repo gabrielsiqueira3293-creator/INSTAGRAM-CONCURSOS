@@ -1,6 +1,8 @@
 # Questão real desenhada — PM-SP 2023, questão 26
 
-Vídeo educativo independente, 60 segundos, 1080 × 1920, 30 fps. O convite inicial é “Vamos resolver essa questão real de concurso?”. Durante a leitura integral do enunciado e das cinco alternativas, os personagens e objetos são construídos; depois vêm a multiplicação, a divisão e a conferência da resposta.
+Versão atual: **mais demonstração gráfica e menos texto**, 60 segundos, 1080 × 1920, 30 fps. A narração mantém o convite para resolver e a leitura completa da questão real. A imagem mostra personagens, quantidades, operações e a repartição dos salgadinhos; títulos explicativos e legendas corridas foram retirados por solicitação do responsável.
+
+A [legenda completa em SRT](legendas/questao26-visual.srt) fica separada para uso opcional. O vídeo não foi publicado no Instagram.
 
 ## Fonte e conferência
 
@@ -13,16 +15,18 @@ PDFs de terceiros, modelos de voz e arquivos locais de trabalho ficam fora do Gi
 
 ## Construção do motion
 
-`roteiro.json` é a fonte dos tempos das cenas e da narração. `src/questao.json` contém os dados verificados. Desenhos SVG próprios em `Illustrations.tsx`; Remotion dirige a animação por quadro.
+`roteiro.json` mantém os tempos e a narração. `src/questao.json` contém os dados verificados. A versão visual está em `src/GraphicVideo.tsx`, com desenhos próprios de `Illustrations.tsx`.
 
-- Personagens com chão e sombra; entradas dos seis convidados extras separadas das dezoito pessoas previstas.
-- Traçados e preenchimentos progressivos. Bandeja com **216 símbolos**, em 18 colunas e 12 fileiras, construída por partes de 180 e 36.
-- Deslocamento por uma seta até nove posições no prato, em três fileiras de três. É um diagrama de distribuição, não uma simulação física de comida voando.
-- Recuo suave da câmera, pequenas aproximações e entradas com desaceleração. Transições com cortina azul, rastro e o mesmo símbolo de salgadinho; o corte ocorre quando a cortina cobre a tela.
-- Narração em português, trilha e efeitos sintetizados próprios. Legendas alinhadas pelos fonemas da mesma síntese; a ligação “para que” recebe um destaque conjunto.
-- A referência [Dgxv-UQBBbZ](https://www.instagram.com/reel/Dgxv-UQBBbZ/) foi vista no navegador: personagens 2D arredondados, cenários coloridos e objetos demonstrando a fala. Nenhum frame, áudio ou personagem foi copiado.
+- A cena da festa é desenhada durante a leitura: primeiro as 18 pessoas, depois o prato de 12 salgadinhos, e então os seis convidados extras.
+- A bandeja representa exatamente **216 símbolos**, em 18 colunas por 12 fileiras. As dimensões da grade substituem as frases de explicação.
+- Os mesmos **216 símbolos são repartidos em 24 pratos, com nove em cada**. Cada símbolo mantém sua identidade no movimento. Não se trata de uma simulação física de comida voando, e sim de um diagrama de distribuição.
+- Um dos 24 pratos é ampliado, com seu participante, para conferir as três fileiras de três. Os outros pratos perdem destaque durante a aproximação.
+- A comparação final usa duas pequenas plateias, com 18 e 24 pessoas, e pratos com 12 e 9 salgadinhos. O gabarito aparece como `B · 9`.
+- Entradas com desaceleração, enquadramento suave e transições por cortina com rastro e o mesmo símbolo de salgadinho. O corte é coberto pelo movimento.
+- Narração em português, trilha e efeitos próprios preservados. Sem legenda corrida queimada; a versão SRT tem os mesmos tempos da síntese.
+- A referência [Dgxv-UQBBbZ](https://www.instagram.com/reel/Dgxv-UQBBbZ/) foi observada no navegador na produção inicial: personagens 2D arredondados, cenários coloridos e objetos demonstrando a fala. Nenhum frame, áudio ou personagem foi copiado.
 
-Foram aplicadas as skills do banco do responsável: `gancho-video`, `motion-interface` e as instruções oficiais de Remotion. A proposta do gancho de leitura segue a orientação explícita do responsável; a nota heurística do banco não é previsão de retenção. Não há publicação, métricas ou gancho vencedor.
+Foram aplicadas as skills do banco do responsável: `gancho-video`, `motion-interface` e as instruções oficiais de Remotion. A composição segue a preferência expressa por menos texto. Não há publicação, métricas ou gancho vencedor.
 
 ## Rodar e exportar
 
@@ -37,10 +41,10 @@ npm run render -- --browser-executable=/usr/bin/chromium
 O navegador incluído no Remotion também pode ser usado em ambientes que consigam baixá-lo. Aqui o download desse navegador retornou HTTP 403; a exportação utiliza o Chromium instalado.
 
 ```sh
-npm exec -- remotion still src/index.ts Capa-Questao26 out/capa-questao26.png --browser-executable=/usr/bin/chromium
+npm exec -- remotion still src/index.ts Capa-Grafica out/capa-visual.png --browser-executable=/usr/bin/chromium
 ```
 
-A composição principal é `Festa-Questao26`. O áudio final já está em `public/audio/`; não é necessário instalar o sintetizador para renderizar. `Gancho-B` e `Gancho-C` preservam opções anteriores para exploração; a entrega atual usa o gancho de leitura aprovado em conversa. MP4s e folhas de conferência ficam em `out/`, ignorado no Git.
+A composição principal é `Festa-Grafica`, exportada para `out/questao26-visual.mp4`. A versão anterior, com mais texto, está preservada em `Festa-Questao26` e pode ser exportada com `npm run render:leitura`. O áudio final já está em `public/audio/`; não é necessário instalar o sintetizador para renderizar. `Gancho-B` e `Gancho-C` preservam opções anteriores para exploração; a entrega atual usa o gancho de leitura aprovado em conversa. MP4s e folhas de conferência ficam em `out/`, ignorado no Git.
 
 ## Regenerar a voz e o som
 

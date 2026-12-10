@@ -13,3 +13,13 @@ Consulta e produção em 10/12/2026. O vídeo não foi publicado no Instagram.
 O script `scripts/conferir_video.py` verifica duração, dimensões, taxa de quadros, codecs, áudio e gera as folhas e o SHA-256 em `out/conferencia-final/`. Esse diretório e os MP4s ficam fora do Git.
 
 MP4 final: 60,011 s, 1.800 quadros, H.264 1080 × 1920 a 30 fps, áudio AAC estéreo. Medição no MP4: **−14,66 LUFS**, pico verdadeiro **−4,46 dBTP**, LRA 3,6 LU. [Hash e registro técnico](entrega.json).
+
+## Revisão com menos texto
+
+O responsável solicitou uma apresentação principalmente gráfica. `Festa-Grafica` preserva o enunciado narrado, as quantidades e o gabarito, e substitui os blocos de texto por desenhos ampliados. A legenda completa fica separada em SRT.
+
+A repartição mantém 216 símbolos distintos, com grupos de nove: 24 × 9 = 216. São 24 pratos e 24 participantes na cena de distribuição; ao ampliar um prato, nove símbolos e seu participante permanecem em destaque. A comparação final usa 18 e 24 participantes e pratos de 12 e 9 itens.
+
+Os quadros de planejamento foram conferidos antes da exportação. A folha final é gerada a partir do MP4 em `out/conferencia-questao26-visual/`. A validação da versão anterior acima permanece como histórico.
+
+Versão gráfica final conferida no MP4: 60,011 s, 1.800 quadros, H.264 1080 × 1920 a 30 fps, AAC estéreo, −14,66 LUFS e pico verdadeiro −4,46 dBTP. As folhas de quadros cobrem as sete cenas e os seis cortes de transição. Texto limitado a convite curto, números, operações, rótulos e fonte. O SRT é separado e opcional. [Registro da entrega atual](entrega.json).

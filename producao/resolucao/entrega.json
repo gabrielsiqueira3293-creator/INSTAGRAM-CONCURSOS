@@ -1,6 +1,6 @@
 {
-  "arquivo": "questao26-leitura-e-resolucao.mp4",
-  "sha256": "9125911b8fbb87ec3ebb0cf2c7e5aa23b4fb61e6415d17c7d989cb1074bd3094",
+  "arquivo": "questao26-visual.mp4",
+  "sha256": "534e83dbe9f15d129434a9b57f6e5ff78e6d6d66120445e4b05e8081ba6df8cb",
   "duracao_s": 60.011,
   "largura": 1080,
   "altura": 1920,
@@ -52,12 +52,20 @@
     54.0,
     54.0333
   ],
+  "versao_visual": 3,
+  "status": "renderizado e conferido; não publicado",
+  "data": "2026-12-10",
+  "gabarito": "B — 9 salgadinhos por pessoa",
+  "legenda_separada": "legendas/questao26-visual.srt",
+  "composicao": "Festa-Grafica",
   "audio_medido": {
     "integrado_lufs": -14.66,
     "pico_verdadeiro_dbtp": -4.46,
     "lra_lu": 3.6
   },
-  "status": "renderizado e conferido; não publicado",
-  "data": "2026-12-10",
-  "gabarito": "B — 9 salgadinhos por pessoa"
+  "reparticao": {
+    "simbolos": 216,
+    "pratos": 24,
+    "itens_por_prato": 9
+  }
 }

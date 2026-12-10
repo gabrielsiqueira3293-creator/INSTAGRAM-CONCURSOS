@@ -15,3 +15,5 @@ As 12 propostas anteriores estão preservadas. Entre elas, as cinco maiores nota
 | G0005 | 86,5 | Doze pra cada? Só antes dos convidados extras. |
 
 Nenhuma foi testada no Instagram. Não há vencedor ou publicação registrada. A exportação atual tem 60 segundos e usa G0013.
+
+Revisão visual solicitada: o gancho narrado permanece, com o texto curto “Resolve comigo?” e desenhos maiores. A composição principal agora é `Festa-Grafica`; o restante da resolução usa a distribuição de 216 símbolos em 24 pratos. Não representa um novo teste de desempenho.

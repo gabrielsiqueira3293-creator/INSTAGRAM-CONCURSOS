@@ -5,8 +5,9 @@
   "scripts": {
     "studio": "remotion studio src/index.ts --port=3000 --no-open",
     "typecheck": "tsc --noEmit",
-    "render": "remotion render src/index.ts Festa-Questao26 out/questao26-leitura-e-resolucao.mp4 --codec=h264 --crf=18 --concurrency=2",
-    "frames": "remotion render src/index.ts Festa-Questao26 out/quadros --frames=0,45,100,240,400,600,800,1000,1200,1400,1550 --image-format=png"
+    "render": "remotion render src/index.ts Festa-Grafica out/questao26-visual.mp4 --codec=h264 --crf=18 --concurrency=2",
+    "frames": "remotion render src/index.ts Festa-Grafica out/quadros-graficos --frames=0,45,150,280,420,600,840,930,1070,1130,1280,1400,1550,1750 --image-format=png",
+    "render:leitura": "remotion render src/index.ts Festa-Questao26 out/questao26-leitura-e-resolucao.mp4 --codec=h264 --crf=18 --concurrency=2"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.549",

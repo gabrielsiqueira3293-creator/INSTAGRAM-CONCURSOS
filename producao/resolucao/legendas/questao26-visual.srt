@@ -1,0 +1,131 @@
+1
+00:00:00,151 --> 00:00:01,626
+Vamos resolver essa questão real
+
+2
+00:00:01,684 --> 00:00:02,636
+de concurso?
+
+3
+00:00:03,291 --> 00:00:04,870
+Gerson calculou que haveria dezoito
+
+4
+00:00:04,939 --> 00:00:06,483
+pessoas na festa de aniversário
+
+5
+00:00:06,518 --> 00:00:07,760
+de seu filho e encomendou
+
+6
+00:00:07,818 --> 00:00:09,223
+salgadinhos de modo que havia
+
+7
+00:00:09,270 --> 00:00:11,313
+doze salgadinhos para cada pessoa.
+
+8
+00:00:12,244 --> 00:00:13,928
+De fato, estiveram na festa
+
+9
+00:00:14,009 --> 00:00:15,669
+vinte e quatro pessoas, e
+
+10
+00:00:15,692 --> 00:00:17,294
+Gerson concluiu que a quantidade
+
+11
+00:00:17,329 --> 00:00:18,653
+de salgadinhos encomendada era
+
+12
+00:00:18,711 --> 00:00:20,325
+suficiente para que cada pessoa
+
+13
+00:00:20,394 --> 00:00:22,856
+comesse: dez, nove, oito, sete
+
+14
+00:00:22,902 --> 00:00:24,110
+ou seis salgadinhos?
+
+15
+00:00:25,256 --> 00:00:27,647
+Primeiro, descubra o total. Dezoito
+
+16
+00:00:27,682 --> 00:00:29,017
+vezes doze dá duzentos e
+
+17
+00:00:29,052 --> 00:00:31,096
+dezesseis salgadinhos. Essa é a
+
+18
+00:00:31,130 --> 00:00:32,466
+quantidade que ele tem.
+
+19
+00:00:33,281 --> 00:00:34,645
+Agora divida os duzentos e
+
+20
+00:00:34,678 --> 00:00:36,308
+dezesseis salgadinhos entre as vinte
+
+21
+00:00:36,375 --> 00:00:38,515
+e quatro pessoas. Duzentos e
+
+22
+00:00:38,549 --> 00:00:39,857
+dezesseis dividido por vinte e
+
+23
+00:00:39,902 --> 00:00:41,354
+quatro é nove. Veja o
+
+24
+00:00:41,410 --> 00:00:43,229
+prato: três fileiras de três.
+
+25
+00:00:43,539 --> 00:00:44,848
+Nove para cada pessoa.
+
+26
+00:00:45,279 --> 00:00:47,195
+Mais pessoas, menos salgadinhos para
+
+27
+00:00:47,253 --> 00:00:48,541
+cada uma. Esse é o
+
+28
+00:00:48,565 --> 00:00:50,132
+raciocínio da proporcionalidade
+
+29
+00:00:50,155 --> 00:00:52,361
+inversa. Alternativa B: nove
+
+30
+00:00:52,396 --> 00:00:53,255
+salgadinhos.
+
+31
+00:00:54,314 --> 00:00:55,417
+O segredo é preservar o
+
+32
+00:00:55,452 --> 00:00:57,959
+total. Salve para revisar. A
+
+33
+00:00:58,029 --> 00:00:59,248
+próxima questão vem aí.

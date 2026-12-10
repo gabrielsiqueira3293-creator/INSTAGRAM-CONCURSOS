@@ -4,7 +4,7 @@ import json,subprocess,hashlib,sys
 from PIL import Image,ImageDraw
 
 root=Path(__file__).resolve().parents[1]
-video=Path(sys.argv[1]) if len(sys.argv)>1 else root/'out/questao26-leitura-e-resolucao.mp4'
+video=Path(sys.argv[1]) if len(sys.argv)>1 else root/'out/questao26-visual.mp4'
 score=json.loads((root/'roteiro.json').read_text())
 meta=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(video)],text=True))
 v=next(s for s in meta['streams'] if s['codec_type']=='video');a=next(s for s in meta['streams'] if s['codec_type']=='audio')
@@ -12,7 +12,7 @@ assert (v['width'],v['height'],v['r_frame_rate'])==(1080,1920,'30/1')
 assert abs(float(meta['format']['duration'])-score['duracao_s'])<.1
 assert int(v['nb_frames'])==score['duracao_s']*30
 assert abs(float(a['duration'])-score['duracao_s'])<.15
-out=root/'out/conferencia-final';out.mkdir(parents=True,exist_ok=True)
+out=root/'out'/('conferencia-'+video.stem);out.mkdir(parents=True,exist_ok=True)
 scene_times=[round(t,3) for c in score['cenas'] for t in (c['inicio']+.25,(c['inicio']+c['fim'])/2,c['fim']-.4)]
 transition_times=[round(c['inicio']+offset/30,4) for c in score['cenas'][1:] for offset in (-1,0,1)]
 for name,times in [('cenas',scene_times),('transicoes',transition_times)]:
