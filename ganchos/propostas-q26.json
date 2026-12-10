@@ -1,0 +1,110 @@
+[
+  {
+    "variante": "A",
+    "fala": "Chegaram seis a mais. E os salgadinhos?",
+    "texto_tela": "Chegaram 6 a mais. E os salgadinhos?",
+    "formula": "numero-choque",
+    "abertura": "zoom-numero",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  },
+  {
+    "variante": "B",
+    "fala": "A festa lotou. A comida, não.",
+    "texto_tela": "A festa lotou. A comida, não.",
+    "formula": "antes-depois",
+    "abertura": "antes-depois",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  },
+  {
+    "variante": "C",
+    "fala": "Mais convidados. Dá pra todo mundo?",
+    "texto_tela": "Mais convidados. Dá pra todo mundo?",
+    "formula": "pergunta-curiosa",
+    "abertura": "pergunta-digitada",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  },
+  {
+    "variante": "D",
+    "fala": "Dezoito viraram vinte e quatro. E a comida?",
+    "texto_tela": "18 viraram 24. E a comida?",
+    "formula": "antes-depois",
+    "abertura": "antes-depois",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  },
+  {
+    "variante": "E",
+    "fala": "Doze pra cada? Só antes dos convidados extras.",
+    "texto_tela": "12 pra cada? Antes dos extras.",
+    "formula": "mito",
+    "abertura": "carimbo",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  },
+  {
+    "variante": "F",
+    "fala": "Você dividiria duzentos e dezesseis por quem?",
+    "texto_tela": "216 salgadinhos. Você divide por quem?",
+    "formula": "pergunta-dor",
+    "abertura": "pergunta-digitada",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  },
+  {
+    "variante": "G",
+    "fala": "Duas contas resolvem essa festa. Você consegue?",
+    "texto_tela": "2 contas. Você resolve a festa?",
+    "formula": "lista",
+    "abertura": "zoom-numero",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  },
+  {
+    "variante": "H",
+    "fala": "Você guarda o total e resolve a festa.",
+    "texto_tela": "216 no total: você resolve a festa.",
+    "formula": "passo-unico",
+    "abertura": "zoom-numero",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  },
+  {
+    "variante": "I",
+    "fala": "Nove ou doze? A festa mudou a conta.",
+    "texto_tela": "9 ou 12? A festa mudou.",
+    "formula": "comparacao",
+    "abertura": "antes-depois",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  },
+  {
+    "variante": "J",
+    "fala": "Você resolveria a festa que caiu na Vunesp?",
+    "texto_tela": "Vunesp: você resolve a festa?",
+    "formula": "desafio",
+    "abertura": "pergunta-digitada",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  },
+  {
+    "variante": "K",
+    "fala": "Duzentos e dezesseis salgadinhos. Vinte e quatro pessoas. Quanto?",
+    "texto_tela": "216 salgadinhos. 24 pessoas. Quanto?",
+    "formula": "numero-choque",
+    "abertura": "zoom-numero",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  },
+  {
+    "variante": "L",
+    "fala": "Por que mais seis mudam cada prato?",
+    "texto_tela": "Por que mais 6 mudam cada prato?",
+    "formula": "pergunta-curiosa",
+    "abertura": "pergunta-digitada",
+    "som": "Narração + pluck original + passagem curta",
+    "imagem": "Gerson e prato com 12 salgadinhos; placa 18 → 24, animação própria da questão real PM-SP/2023/26."
+  }
+]

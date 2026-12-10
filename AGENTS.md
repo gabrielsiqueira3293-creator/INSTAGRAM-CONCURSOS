@@ -9,3 +9,5 @@
 - O repositório é público. Publicar referências e comentários próprios; não copiar arquivos privados, credenciais, PDFs ou apostilas de terceiros sem verificar a autorização pertinente.
 - Antes de produzir vídeo, ler as referências de física e acabamento de motion das skills que forem aplicadas. Conferir números, unidades, texto, diagramas e quadros no celular.
 - Não marcar planejamento como conteúdo publicado. Atualizar o estado de cada entrega com evidências.
+
+- Preferência visual do responsável: menos texto e mais demonstração gráfica. Priorizar personagens, objetos, quantidades e operações animadas; evitar títulos longos, parágrafos e legendas corridas na composição principal. Manter a leitura da questão na narração e disponibilizar a legenda completa separadamente.

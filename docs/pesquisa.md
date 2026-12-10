@@ -81,7 +81,7 @@ Não exigir determinado número de seguidores para vender ou anunciar. Os crité
 
 Aplicar conteúdo estruturado, conferência independente de cálculos, fontes rastreáveis, produção em Remotion e medição por publicação. A curadoria e o planejamento seguiram os métodos dos pacotes motor-viral e lowticket-clone disponibilizados pelo responsável pelo projeto.
 
-O banco usará questões reais. As resoluções e animações serão nossas. O catálogo inicial referencia seis questões da PM-SP e mantém o gabarito definitivo como pendente. Nenhum vídeo foi renderizado nesta etapa.
+O banco usará questões reais. As resoluções e animações serão nossas. O catálogo inicial referencia seis questões da PM-SP. Atualização da produção em 10/12/2026: os seis gabaritos foram conferidos no Comunicado DP-024/321/23; a questão 26 teve a transcrição revisada e foi usada no primeiro vídeo desenhado. [Projeto e fontes](../producao/resolucao/README.md). Os PDFs da pesquisa registram a triagem inicial; o estado atual está no README e no catálogo JSON.
 
 ## 8. Fontes consultadas
 

@@ -1,0 +1,54 @@
+{
+  "questao": {
+    "id": "VUNESP-PMES2303-001-Q26",
+    "banca": "Vunesp",
+    "orgao": "Polícia Militar do Estado de São Paulo",
+    "cargo": "Soldado PM de 2ª Classe",
+    "escolaridade": "nível médio",
+    "ano": 2023,
+    "concurso": "PMES2303",
+    "caderno": "001",
+    "numero": 26,
+    "pagina_pdf": 8,
+    "assunto": "Proporcionalidade inversa",
+    "origem": "questão real identificada em cópia pública do caderno",
+    "fonte_pdf": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf",
+    "fonte_organizadora": "https://www.vunesp.com.br/PMES2303",
+    "sha256_pdf": "75e7d4e033d1cedcd49e0fc1c83421a43423e56fcfb6907557521acf6bca9ccc",
+    "gabarito_oficial": "B",
+    "situacao_gabarito": "conferido no gabarito oficial definitivo, versão 1",
+    "resposta_resolucao_independente": "B",
+    "resolucao_nossa": [
+      "A quantidade encomendada foi 18 × 12 = 216 salgadinhos.",
+      "Com 24 pessoas, a quantidade por pessoa é 216 ÷ 24 = 9.",
+      "O total de salgadinhos permanece o mesmo; aumenta a quantidade de pessoas."
+    ],
+    "visual_sugerido": "Reorganizar um total fixo de 216 itens de 18 para 24 grupos.",
+    "transcricao": "conferida no PDF, página 8, questão 26; pontuação e quebras de linha normalizadas",
+    "condicoes_reproducao": "licença de reprodução comercial não identificada no repositório consultado",
+    "status": "gabarito e transcrição conferidos; selecionada para vídeo",
+    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=8",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NTA5MDA4OA%3d%3d",
+    "documento_gabarito": "Comunicado DP-024/321/23",
+    "sha256_gabarito": "1744917164e1c63f51f9444c6af8cb9e87b56ab34257ba0d4208b15ab35f41a4",
+    "data_aplicacao": "2023-09-17",
+    "enunciado": "Gerson calculou que haveria 18 pessoas na festa de aniversário de seu filho e encomendou salgadinhos de modo que havia 12 salgadinhos para cada pessoa. De fato, estiveram na festa 24 pessoas, e Gerson concluiu que a quantidade de salgadinhos encomendada era suficiente para que cada pessoa comesse",
+    "alternativas": {
+      "A": "10",
+      "B": "9",
+      "C": "8",
+      "D": "7",
+      "E": "6"
+    }
+  },
+  "dados": {
+    "previstos": 18,
+    "porPessoaInicial": 12,
+    "presentes": 24,
+    "extra": 6,
+    "total": 216,
+    "porPessoaFinal": 9,
+    "reducao": 3
+  },
+  "fonte_resumo": "Vunesp · PM-SP · 17/09/2023 · Q26 · versão 1"
+}

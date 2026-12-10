@@ -15,8 +15,8 @@
     "fonte_pdf": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf",
     "fonte_organizadora": "https://www.vunesp.com.br/PMES2303",
     "sha256_pdf": "75e7d4e033d1cedcd49e0fc1c83421a43423e56fcfb6907557521acf6bca9ccc",
-    "gabarito_oficial": null,
-    "situacao_gabarito": "pendente: gabarito definitivo da organizadora ainda não obtido",
+    "gabarito_oficial": "D",
+    "situacao_gabarito": "conferido no gabarito oficial definitivo, versão 1",
     "resposta_resolucao_independente": "D",
     "resolucao_nossa": [
       "MMC(25,15) = 75 minutos.",
@@ -26,8 +26,12 @@
     "visual_sugerido": "Duas linhas de tempo sincronizadas, com marcas a cada 25 e 15 minutos.",
     "transcricao": "o enunciado e as alternativas devem ser consultados na página indicada do PDF; transcrição para produção ainda pendente",
     "condicoes_reproducao": "licença de reprodução comercial não identificada no repositório consultado",
-    "status": "candidata real; aguarda gabarito definitivo e revisão para produção",
-    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=7"
+    "status": "gabarito conferido; revisão de transcrição para produção pendente",
+    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=7",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NTA5MDA4OA%3d%3d",
+    "documento_gabarito": "Comunicado DP-024/321/23",
+    "sha256_gabarito": "1744917164e1c63f51f9444c6af8cb9e87b56ab34257ba0d4208b15ab35f41a4",
+    "data_aplicacao": "2023-09-17"
   },
   {
     "id": "VUNESP-PMES2303-001-Q22",
@@ -45,8 +49,8 @@
     "fonte_pdf": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf",
     "fonte_organizadora": "https://www.vunesp.com.br/PMES2303",
     "sha256_pdf": "75e7d4e033d1cedcd49e0fc1c83421a43423e56fcfb6907557521acf6bca9ccc",
-    "gabarito_oficial": null,
-    "situacao_gabarito": "pendente: gabarito definitivo da organizadora ainda não obtido",
+    "gabarito_oficial": "A",
+    "situacao_gabarito": "conferido no gabarito oficial definitivo, versão 1",
     "resposta_resolucao_independente": "A",
     "resolucao_nossa": [
       "O efetivo inicial é 72 240 ÷ 645 = 112 policiais.",
@@ -56,8 +60,12 @@
     "visual_sugerido": "População fixa e dois quadros com 112 e 240 policiais representados por grupos.",
     "transcricao": "o enunciado e as alternativas devem ser consultados na página indicada do PDF; transcrição para produção ainda pendente",
     "condicoes_reproducao": "licença de reprodução comercial não identificada no repositório consultado",
-    "status": "candidata real; aguarda gabarito definitivo e revisão para produção",
-    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=7"
+    "status": "gabarito conferido; revisão de transcrição para produção pendente",
+    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=7",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NTA5MDA4OA%3d%3d",
+    "documento_gabarito": "Comunicado DP-024/321/23",
+    "sha256_gabarito": "1744917164e1c63f51f9444c6af8cb9e87b56ab34257ba0d4208b15ab35f41a4",
+    "data_aplicacao": "2023-09-17"
   },
   {
     "id": "VUNESP-PMES2303-001-Q23",
@@ -75,8 +83,8 @@
     "fonte_pdf": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf",
     "fonte_organizadora": "https://www.vunesp.com.br/PMES2303",
     "sha256_pdf": "75e7d4e033d1cedcd49e0fc1c83421a43423e56fcfb6907557521acf6bca9ccc",
-    "gabarito_oficial": null,
-    "situacao_gabarito": "pendente: gabarito definitivo da organizadora ainda não obtido",
+    "gabarito_oficial": "A",
+    "situacao_gabarito": "conferido no gabarito oficial definitivo, versão 1",
     "resposta_resolucao_independente": "A",
     "resolucao_nossa": [
       "A queda absoluta foi 217 − 198 = 19 ocorrências.",
@@ -86,8 +94,12 @@
     "visual_sugerido": "Barras de 217 e 198, com a diferença de 19 destacada e a base 217 identificada.",
     "transcricao": "o enunciado e as alternativas devem ser consultados na página indicada do PDF; transcrição para produção ainda pendente",
     "condicoes_reproducao": "licença de reprodução comercial não identificada no repositório consultado",
-    "status": "candidata real; aguarda gabarito definitivo e revisão para produção",
-    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=7"
+    "status": "gabarito conferido; revisão de transcrição para produção pendente",
+    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=7",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NTA5MDA4OA%3d%3d",
+    "documento_gabarito": "Comunicado DP-024/321/23",
+    "sha256_gabarito": "1744917164e1c63f51f9444c6af8cb9e87b56ab34257ba0d4208b15ab35f41a4",
+    "data_aplicacao": "2023-09-17"
   },
   {
     "id": "VUNESP-PMES2303-001-Q25",
@@ -105,8 +117,8 @@
     "fonte_pdf": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf",
     "fonte_organizadora": "https://www.vunesp.com.br/PMES2303",
     "sha256_pdf": "75e7d4e033d1cedcd49e0fc1c83421a43423e56fcfb6907557521acf6bca9ccc",
-    "gabarito_oficial": null,
-    "situacao_gabarito": "pendente: gabarito definitivo da organizadora ainda não obtido",
+    "gabarito_oficial": "D",
+    "situacao_gabarito": "conferido no gabarito oficial definitivo, versão 1",
     "resposta_resolucao_independente": "D",
     "resolucao_nossa": [
       "Defina Helena = x; Mara = 2x + 16; Selma = (2x + 16)/2 + 10 = x + 18.",
@@ -116,8 +128,12 @@
     "visual_sugerido": "Três barras relacionadas a x; substituir pelos valores somente depois de resolver a equação.",
     "transcricao": "o enunciado e as alternativas devem ser consultados na página indicada do PDF; transcrição para produção ainda pendente",
     "condicoes_reproducao": "licença de reprodução comercial não identificada no repositório consultado",
-    "status": "candidata real; aguarda gabarito definitivo e revisão para produção",
-    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=8"
+    "status": "gabarito conferido; revisão de transcrição para produção pendente",
+    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=8",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NTA5MDA4OA%3d%3d",
+    "documento_gabarito": "Comunicado DP-024/321/23",
+    "sha256_gabarito": "1744917164e1c63f51f9444c6af8cb9e87b56ab34257ba0d4208b15ab35f41a4",
+    "data_aplicacao": "2023-09-17"
   },
   {
     "id": "VUNESP-PMES2303-001-Q26",
@@ -135,8 +151,8 @@
     "fonte_pdf": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf",
     "fonte_organizadora": "https://www.vunesp.com.br/PMES2303",
     "sha256_pdf": "75e7d4e033d1cedcd49e0fc1c83421a43423e56fcfb6907557521acf6bca9ccc",
-    "gabarito_oficial": null,
-    "situacao_gabarito": "pendente: gabarito definitivo da organizadora ainda não obtido",
+    "gabarito_oficial": "B",
+    "situacao_gabarito": "conferido no gabarito oficial definitivo, versão 1",
     "resposta_resolucao_independente": "B",
     "resolucao_nossa": [
       "A quantidade encomendada foi 18 × 12 = 216 salgadinhos.",
@@ -144,10 +160,23 @@
       "O total de salgadinhos permanece o mesmo; aumenta a quantidade de pessoas."
     ],
     "visual_sugerido": "Reorganizar um total fixo de 216 itens de 18 para 24 grupos.",
-    "transcricao": "o enunciado e as alternativas devem ser consultados na página indicada do PDF; transcrição para produção ainda pendente",
+    "transcricao": "conferida no PDF, página 8, questão 26; pontuação e quebras de linha normalizadas",
     "condicoes_reproducao": "licença de reprodução comercial não identificada no repositório consultado",
-    "status": "candidata real; aguarda gabarito definitivo e revisão para produção",
-    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=8"
+    "status": "vídeo renderizado e conferido; não publicado",
+    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=8",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NTA5MDA4OA%3d%3d",
+    "documento_gabarito": "Comunicado DP-024/321/23",
+    "sha256_gabarito": "1744917164e1c63f51f9444c6af8cb9e87b56ab34257ba0d4208b15ab35f41a4",
+    "data_aplicacao": "2023-09-17",
+    "enunciado": "Gerson calculou que haveria 18 pessoas na festa de aniversário de seu filho e encomendou salgadinhos de modo que havia 12 salgadinhos para cada pessoa. De fato, estiveram na festa 24 pessoas, e Gerson concluiu que a quantidade de salgadinhos encomendada era suficiente para que cada pessoa comesse",
+    "alternativas": {
+      "A": "10",
+      "B": "9",
+      "C": "8",
+      "D": "7",
+      "E": "6"
+    },
+    "projeto_video": "producao/resolucao"
   },
   {
     "id": "VUNESP-PMES2303-001-Q28",
@@ -165,8 +194,8 @@
     "fonte_pdf": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf",
     "fonte_organizadora": "https://www.vunesp.com.br/PMES2303",
     "sha256_pdf": "75e7d4e033d1cedcd49e0fc1c83421a43423e56fcfb6907557521acf6bca9ccc",
-    "gabarito_oficial": null,
-    "situacao_gabarito": "pendente: gabarito definitivo da organizadora ainda não obtido",
+    "gabarito_oficial": "C",
+    "situacao_gabarito": "conferido no gabarito oficial definitivo, versão 1",
     "resposta_resolucao_independente": "C",
     "resolucao_nossa": [
       "Some os minutos: 3×45 + 7×30 + 4×15 + 9×20 = 585 minutos.",
@@ -176,7 +205,11 @@
     "visual_sugerido": "Quatro grupos de dias, seus totais de minutos e a conversão em blocos de 60 minutos.",
     "transcricao": "o enunciado e as alternativas devem ser consultados na página indicada do PDF; transcrição para produção ainda pendente",
     "condicoes_reproducao": "licença de reprodução comercial não identificada no repositório consultado",
-    "status": "candidata real; aguarda gabarito definitivo e revisão para produção",
-    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=9"
+    "status": "gabarito conferido; revisão de transcrição para produção pendente",
+    "enunciado_referencia": "https://github.com/joaopaulojpfds0-maker/pmsp-provas/blob/main/provas/prova-2023-09.pdf#page=9",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NTA5MDA4OA%3d%3d",
+    "documento_gabarito": "Comunicado DP-024/321/23",
+    "sha256_gabarito": "1744917164e1c63f51f9444c6af8cb9e87b56ab34257ba0d4208b15ab35f41a4",
+    "data_aplicacao": "2023-09-17"
   }
 ]

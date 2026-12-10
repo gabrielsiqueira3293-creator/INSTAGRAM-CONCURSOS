@@ -1,9 +1,7 @@
 # Produção em Remotion
 
-Próximo trabalho: criar um template de resolução visual reutilizável, com enunciado, alternativas, dados, diagrama, passos e conclusão.
+O primeiro [projeto de resolução desenhada](resolucao/README.md) usa a questão real 26 da Vunesp/PM-SP/2023. Gabarito definitivo conferido: **B — 9 salgadinhos por pessoa**.
 
-O catálogo em `questoes/pmsp-2023.json` guarda referências de questões reais e sugestões de visual. As resoluções independentes já têm cálculos conferidos, mas os gabaritos definitivos ainda estão pendentes. Não há vídeo renderizado nem marca aprovada nesta pasta.
+São 60 segundos em 1080 × 1920, 30 fps, com personagens próprios, desenhos progressivos, construção da conta, redistribuição dos 216 símbolos entre 24 pratos, transições e narração em português. A revisão visual retirou títulos e legendas corridas; o SRT completo acompanha separadamente. A abertura segue o convite de leitura solicitado pelo responsável; opções anteriores permanecem no banco de ganchos. Nome e arroba da marca ainda não foram aprovados.
 
-Cada composição deve carregar os dados da questão por ID, mostrar a fonte da prova e preservar o significado matemático dos diagramas. O conteúdo da resolução deve continuar compreensível sem som. Animar uma operação por vez e reservar tempo para ler os dados e conferir a resposta.
-
-Formato inicial de teste: 1080 × 1920, 30 fps, duração ajustada à complexidade. Medir retenção e dúvidas reais antes de fixar uma duração como padrão.
+Os arquivos renderizados ficam em `resolucao/out/`, fora do Git. O banco de ganchos guarda propostas e critérios; não há publicação, dados de desempenho ou vencedor declarado.

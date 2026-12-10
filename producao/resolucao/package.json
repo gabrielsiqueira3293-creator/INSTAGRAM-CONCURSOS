@@ -1,0 +1,28 @@
+{
+  "name": "instagram-concursos-resolucao",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts --port=3000 --no-open",
+    "typecheck": "tsc --noEmit",
+    "render": "remotion render src/index.ts Festa-Grafica out/questao26-visual.mp4 --codec=h264 --crf=18 --concurrency=2",
+    "frames": "remotion render src/index.ts Festa-Grafica out/quadros-graficos --frames=0,45,150,280,420,600,840,930,1070,1130,1280,1400,1550,1750 --image-format=png",
+    "render:leitura": "remotion render src/index.ts Festa-Questao26 out/questao26-leitura-e-resolucao.mp4 --codec=h264 --crf=18 --concurrency=2"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -20,9 +20,11 @@ Objetivo de 2027: construir audiência com conteúdo útil, conhecer suas dificu
 
 Pesquisa e planejamento feitos em 10/12/2026. O catálogo inicial referencia questões 21, 22, 23, 25, 26 e 28 do caderno PMES2303/001, Soldado PM de 2ª Classe, em cópia pública atribuída a setembro de 2023. A seleção foi localizada também na página oficial da Vunesp.
 
-**Os gabaritos definitivos ainda precisam ser conferidos.** As respostas das resoluções locais não são apresentadas como gabaritos oficiais. As seis candidatas não estão liberadas para produção final. Os arquivos originais são acessados pelos links de origem; o repositório guarda referências e comentários próprios.
+Os seis resultados foram conferidos no **gabarito oficial definitivo, versão 1**, Comunicado DP-024/321/23: 21-D, 22-A, 23-A, 25-D, 26-B e 28-C. O documento confirma a aplicação em 17/09/2023. [Evidência documental](questoes/fontes/pmsp-2023-gabarito-definitivo.json). A questão 26 também teve a transcrição conferida no caderno e foi selecionada para o primeiro vídeo; as demais aguardam essa revisão para produção. PDFs de terceiros ficam fora do Git.
 
-O calendário contém pautas, não resoluções prontas. A apresentação do Instagram foi aplicada e as artes institucionais dos destaques estão no diretório de produção; consultar seu registro de execução para o estado de publicação. Ainda não há vídeos de resolução renderizados, produto comercial completo, checkout, campanhas ou agendamentos. As métricas estão vazias porque não houve publicação medida.
+O calendário contém pautas, não publicações prontas. O primeiro [projeto Remotion](producao/resolucao/README.md) resolve a questão 26 em 60 segundos, com leitura narrada e resolução principalmente gráfica. A revisão atual reduz texto e mostra os 216 salgadinhos repartidos em 24 pratos. Os MP4s são entregues no workspace e ficam fora do Git.
+
+A apresentação do Instagram foi aplicada na conta de origem e as artes institucionais dos destaques estão no diretório de produção, preservadas para uso em outra conta; consultar seu registro de execução para o estado dos envios e dos destaques. Ainda não há produto comercial completo, checkout, campanhas ou agendamentos. As métricas estão vazias porque não houve publicação medida.
 
 ## Fluxo de uma questão
 
@@ -40,7 +42,7 @@ docs/             pesquisa, plano, fontes e PDFs dos documentos do projeto
 planejamento/     calendário editorial e modelo de métricas
 questoes/         catálogo rastreável de questões reais
 scripts/          conferência dos dados e consulta do PDF de origem
-producao/         próximo trabalho: template de resolução em Remotion
+producao/         projeto Remotion, roteiro, desenhos e áudio do primeiro vídeo
 ```
 
 Para verificar o catálogo, com Python 3:
