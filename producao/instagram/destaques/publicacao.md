@@ -14,12 +14,16 @@ As dez artes estão prontas e foram revisadas visualmente. As cinco aberturas fo
 
 As cinco capas diferentes estão prontas em `capas/`, mas ainda não foram aplicadas no perfil. Nenhum destaque está sendo declarado concluído por este registro.
 
-## Retomada
+## Encerramento e uso em outra conta
+
+Por orientação do responsável, a configuração da conta de origem foi encerrada. O pacote foi preservado no repositório para uso em outra conta. Não há nova conta configurada, e a montagem dos destaques na conta de origem não foi concluída.
+
+Os passos abaixo são instruções para o responsável na nova conta, não tarefas agendadas nem ações já executadas. Antes de publicar, substituir a arroba incorporada às cinco aberturas; as capas não precisam dessa troca.
 
 1. Conferir os cinco Stories recentes no perfil ou arquivo.
 2. Criar os destaques, começando por Dúvidas, Revisão, Lógica, Matemática e Comece aqui para tentar obter a ordem visual desejada.
 3. Selecionar a abertura correta em cada destaque e aplicar a capa temática correspondente.
 4. Conferir os nomes, as imagens no recorte circular e os Stories abertos pelo destaque.
-5. Registrar os links observados de cada destaque e atualizar esta tabela com o resultado verificado.
+5. Registrar os links observados de cada destaque e criar um registro de execução da nova conta, preservando este histórico.
 
 Nenhum anúncio foi ativado. Nenhuma questão pendente de gabarito foi usada nas aberturas.

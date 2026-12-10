@@ -2,7 +2,7 @@
 
 Projeto de conteúdo para **Matemática e Raciocínio Lógico em concursos de nível médio**, com resolução de questões reais e explicações visuais em Remotion.
 
-Objetivo de 2027: construir audiência com conteúdo útil, conhecer suas dificuldades e preparar produtos e campanhas de venda sustentáveis. Perfil escolhido pelo responsável: **Questão Desenhada**, [@questaodesenhada](https://www.instagram.com/questaodesenhada/).
+Objetivo de 2027: construir audiência com conteúdo útil, conhecer suas dificuldades e preparar produtos e campanhas de venda sustentáveis. Identidade utilizada nas artes: **Questão Desenhada**. O material foi preservado para uso em outra conta de Instagram, a ser escolhida pelo responsável; a conta de origem não será mais configurada nesta entrega.
 
 ## Comece aqui
 

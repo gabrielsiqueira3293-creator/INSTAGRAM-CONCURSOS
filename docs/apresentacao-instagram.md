@@ -18,4 +18,6 @@ A conta já tinha painel profissional ativo e a categoria Educação visível. A
 
 As [aberturas e capas dos destaques](../producao/instagram/destaques/README.md) seguem o foco em concursos de nível médio. A publicação de Stories e montagem dos destaques foram autorizadas pelo responsável em 10/12/2026. O estado de execução está separado dos arquivos preparados.
 
+Posteriormente, o responsável encerrou a configuração dessa conta e pediu que todo o material fosse salvo no repositório para uso em outra conta. O nome e a bio acima ficam como textos reutilizáveis e histórico do que foi aplicado; não representam configuração da nova conta, cuja arroba ainda não foi informada.
+
 Não foram ativados anúncios nesta entrega. O catálogo de questões reais e suas pendências de gabarito permanecem separados das peças institucionais.

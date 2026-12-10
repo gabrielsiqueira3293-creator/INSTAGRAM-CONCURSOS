@@ -1,6 +1,6 @@
 # Destaques — Questão Desenhada
 
-Perfil: [@questaodesenhada](https://www.instagram.com/questaodesenhada/).
+Identidade: **Questão Desenhada**. Conta de origem das artes: `@questaodesenhada`. O responsável decidiu reutilizar o pacote em outra conta, ainda não informada. Nenhuma configuração adicional será feita na conta de origem nesta entrega.
 
 Este diretório reúne cinco aberturas de Stories e cinco capas diferentes. As peças são conteúdo de apresentação do projeto, sem questões atribuídas a bancas, resultados prometidos ou depoimentos inventados.
 
@@ -28,6 +28,8 @@ Este diretório reúne cinco aberturas de Stories e cinco capas diferentes. As p
 - `capas/capa-duvidas.png`
 
 As capas são arquivos quadrados com símbolos centrais para recorte circular. Os Stories são verticais. As dimensões reais e hashes dos PNGs constam em `manifesto.json`; os arquivos não foram apresentados como exportações exatas de 1080 × 1920.
+
+Os textos completos e os prompts para recriar ou adaptar as peças estão em [`textos-e-prompts.md`](textos-e-prompts.md). As capas não têm arroba. Os cinco Stories têm `@questaodesenhada` incorporado à imagem: substituir essa assinatura antes de publicar em uma conta com outra arroba. A nova arroba não foi inventada nem aplicada a estas artes.
 
 ## Direção visual
 
