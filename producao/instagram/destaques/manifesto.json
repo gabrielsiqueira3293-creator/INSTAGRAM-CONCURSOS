@@ -1,0 +1,76 @@
+{
+  "perfil": "questaodesenhada",
+  "data": "2026-12-10",
+  "arquivos": [
+    {
+      "arquivo": "capas/capa-comece-aqui.png",
+      "largura": 1254,
+      "altura": 1254,
+      "bytes": 1205172,
+      "sha256": "7856d89dd0714a13a1c9ea19c4d13e2c2c914fc45506337318eb9cad062657cb"
+    },
+    {
+      "arquivo": "capas/capa-duvidas.png",
+      "largura": 1254,
+      "altura": 1254,
+      "bytes": 1206162,
+      "sha256": "c6dcedb305641f9b7e46210e41332d5b252884c49c2f448175ece1a832b4aebc"
+    },
+    {
+      "arquivo": "capas/capa-logica.png",
+      "largura": 1254,
+      "altura": 1254,
+      "bytes": 1209992,
+      "sha256": "e41fbdc2b11df67b3dbb2a33a5c8aac5ce5607f2a0d69f2a6188565bd2268440"
+    },
+    {
+      "arquivo": "capas/capa-matematica.png",
+      "largura": 1254,
+      "altura": 1254,
+      "bytes": 1085572,
+      "sha256": "f06202bbe24722e18a3a42baedff296494717a94d46d6e84fad91c908893a072"
+    },
+    {
+      "arquivo": "capas/capa-revisao.png",
+      "largura": 1254,
+      "altura": 1254,
+      "bytes": 1279008,
+      "sha256": "37b75509d0a826e80bff8831218573014c12f0cd1e8c444bad522f6eba2c4ef2"
+    },
+    {
+      "arquivo": "stories/01-comece-aqui.png",
+      "largura": 941,
+      "altura": 1672,
+      "bytes": 1458216,
+      "sha256": "88213c7b30b9454278533e9f673fd8219e9579d462ff59e967ff706fff9bf931"
+    },
+    {
+      "arquivo": "stories/02-matematica.png",
+      "largura": 916,
+      "altura": 1717,
+      "bytes": 1461287,
+      "sha256": "90eb1baf6ecb50943458d46909fd39ff93780f0d5864d1661c6607f9c818f9e6"
+    },
+    {
+      "arquivo": "stories/03-logica.png",
+      "largura": 916,
+      "altura": 1717,
+      "bytes": 1425411,
+      "sha256": "8ab0cd3595fdd238e3568acd02eb6c2f9944d657650f74f4f24d2325fc44d590"
+    },
+    {
+      "arquivo": "stories/04-revisao.png",
+      "largura": 916,
+      "altura": 1717,
+      "bytes": 1413748,
+      "sha256": "fe649023194b490b860f1f54d8e262e42417001a6976ccc9a4790522829dc103"
+    },
+    {
+      "arquivo": "stories/05-duvidas.png",
+      "largura": 916,
+      "altura": 1717,
+      "bytes": 1413898,
+      "sha256": "7597ee24ba37991d093e4b34b412698743869c88a9ad30cc04ade452baa129b6"
+    }
+  ]
+}
