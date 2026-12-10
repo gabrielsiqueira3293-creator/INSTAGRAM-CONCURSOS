@@ -2,7 +2,7 @@
 
 Projeto de conteúdo para **Matemática e Raciocínio Lógico em concursos de nível médio**, com resolução de questões reais e explicações visuais em Remotion.
 
-Objetivo de 2027: construir audiência com conteúdo útil, conhecer suas dificuldades e preparar produtos e campanhas de venda sustentáveis. Nome e arroba do Instagram ainda estão em definição.
+Objetivo de 2027: construir audiência com conteúdo útil, conhecer suas dificuldades e preparar produtos e campanhas de venda sustentáveis. Perfil escolhido pelo responsável: **Questão Desenhada**, [@questaodesenhada](https://www.instagram.com/questaodesenhada/).
 
 ## Comece aqui
 
@@ -12,6 +12,9 @@ Objetivo de 2027: construir audiência com conteúdo útil, conhecer suas dificu
 - [Primeiros 30 dias](planejamento/calendario-30-dias.csv): 22 Reels e 8 carrosséis planejados.
 - [Métricas](planejamento/metricas.csv): modelo vazio para registrar resultados em 24 h, 72 h e D+7.
 - [Catálogo inicial](questoes/pmsp-2023.json): seis questões reais identificadas por caderno, número e página, com resolução independente nossa.
+- [Apresentação do Instagram](docs/apresentacao-instagram.md): nome, bio e categoria conferidos no perfil.
+- [Artes dos destaques](producao/instagram/destaques/README.md): cinco aberturas de Stories, cinco capas distintas e instruções de organização.
+- [Estado da montagem dos destaques](producao/instagram/destaques/publicacao.md): evidências de execução, separadas dos arquivos preparados.
 
 ## Estado atual
 
@@ -19,7 +22,7 @@ Pesquisa e planejamento feitos em 10/12/2026. O catálogo inicial referencia que
 
 **Os gabaritos definitivos ainda precisam ser conferidos.** As respostas das resoluções locais não são apresentadas como gabaritos oficiais. As seis candidatas não estão liberadas para produção final. Os arquivos originais são acessados pelos links de origem; o repositório guarda referências e comentários próprios.
 
-O calendário contém pautas, não publicações prontas. Ainda não há conta vinculada, vídeos renderizados, produto comercial completo, checkout, campanhas ou agendamentos. As métricas estão vazias porque não houve publicação medida.
+O calendário contém pautas, não resoluções prontas. A apresentação do Instagram foi aplicada e as artes institucionais dos destaques estão no diretório de produção; consultar seu registro de execução para o estado de publicação. Ainda não há vídeos de resolução renderizados, produto comercial completo, checkout, campanhas ou agendamentos. As métricas estão vazias porque não houve publicação medida.
 
 ## Fluxo de uma questão
 
