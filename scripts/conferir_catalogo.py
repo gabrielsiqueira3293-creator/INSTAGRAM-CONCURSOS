@@ -1,4 +1,4 @@
-"""Confere rastreabilidade e os resultados locais do primeiro lote; não certifica gabarito oficial."""
+"""Confere rastreabilidade e os resultados locais do primeiro lote; compara o catálogo ao registro do documento oficial consultado."""
 import json
 from fractions import Fraction
 from math import lcm
@@ -7,6 +7,7 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 rows=json.loads((root/'questoes/pmsp-2023.json').read_text())
 required={'id','banca','orgao','cargo','escolaridade','ano','concurso','caderno','numero','pagina_pdf','fonte_pdf','fonte_organizadora','sha256_pdf','situacao_gabarito','resolucao_nossa','status'}
+official=json.loads((root/'questoes/fontes/pmsp-2023-gabarito-definitivo.json').read_text())
 ids=set()
 for row in rows:
     if required-set(row):raise ValueError(f"Campos faltando: {row.get('id')}")
@@ -15,6 +16,9 @@ for row in rows:
     if row['origem']!='questão real identificada em cópia pública do caderno':raise ValueError('Origem inesperada')
     if row['gabarito_oficial'] is None and row['status']=='liberada':raise ValueError('Questão sem gabarito oficial liberada')
     if len(row['sha256_pdf'])!=64:raise ValueError('Hash inválido')
+    assert row['gabarito_oficial']==official['respostas_conferidas'][str(row['numero'])]
+    assert row['gabarito_oficial']==row['resposta_resolucao_independente']
+    assert row['sha256_gabarito']==official['sha256']
 
 # Resoluções independentes, separadas da conferência documental do gabarito.
 assert lcm(25,15)==75 and 9*60+25+5*75==15*60+40

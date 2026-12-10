@@ -1,0 +1,68 @@
+{
+  "questao_id": "VUNESP-PMES2303-001-Q26",
+  "finalidade": "Reels orgânico educativo",
+  "referencia_visual": "https://www.instagram.com/reel/Dgxv-UQBBbZ/",
+  "analise_referencia": "Referência visual observada no navegador: personagens 2D de formas arredondadas, cenário colorido, objetos que demonstram a fala, números e legendas destacados. Desenhos deste projeto são novos.",
+  "marca": "nome e arroba ainda não definidos; sem assinatura de marca provisória no vídeo",
+  "fps": 30,
+  "duracao_s": 60,
+  "hook_principal": "A",
+  "ganchos": {
+    "A": "Vamos resolver essa questão real de concurso?",
+    "B": "A festa lotou. A comida, não.",
+    "C": "Mais convidados. Dá pra todo mundo?"
+  },
+  "cenas": [
+    {
+      "id": "hook",
+      "inicio": 0,
+      "fim": 3,
+      "fala": "Vamos resolver essa questão real de concurso?",
+      "desenho": "Gerson, prato e a mudança de dezoito para vinte e quatro pessoas."
+    },
+    {
+      "id": "plano",
+      "inicio": 3,
+      "fim": 12,
+      "fala": "Gerson calculou que haveria dezoito pessoas na festa de aniversário de seu filho e encomendou salgadinhos de modo que havia doze salgadinhos para cada pessoa.",
+      "desenho": "Leitura da primeira frase: Gerson e 18 convidados; em seguida, o prato com 12 salgadinhos é desenhado item por item."
+    },
+    {
+      "id": "chegada",
+      "inicio": 12,
+      "fim": 25,
+      "fala": "De fato, estiveram na festa vinte e quatro pessoas, e Gerson concluiu que a quantidade de salgadinhos encomendada era suficiente para que cada pessoa comesse: dez, nove, oito, sete ou seis salgadinhos?",
+      "desenho": "Leitura da segunda frase: entram seis convidados extras; surgem as cinco alternativas originais."
+    },
+    {
+      "id": "total",
+      "inicio": 25,
+      "fim": 33,
+      "fala": "Primeiro, descubra o total. Dezoito vezes doze dá duzentos e dezesseis salgadinhos. Essa é a quantidade que ele tem.",
+      "desenho": "Conta de multiplicação e bandeja com dezoito colunas por doze fileiras: duzentos e dezesseis itens."
+    },
+    {
+      "id": "divisao",
+      "inicio": 33,
+      "fim": 45,
+      "fala": "Agora divida os duzentos e dezesseis salgadinhos entre as vinte e quatro pessoas. Duzentos e dezesseis dividido por vinte e quatro é nove. Veja o prato: três fileiras de três. Nove para cada pessoa.",
+      "desenho": "Divisão em etapas e prato com nove salgadinhos, em uma grade três por três."
+    },
+    {
+      "id": "resposta",
+      "inicio": 45,
+      "fim": 54,
+      "fala": "Mais pessoas, menos salgadinhos para cada uma. Esse é o raciocínio da proporcionalidade inversa. Alternativa B: nove salgadinhos.",
+      "desenho": "Comparação de dezoito para vinte e quatro pessoas e de doze para nove itens; gabarito B confirmado."
+    },
+    {
+      "id": "fecho",
+      "inicio": 54,
+      "fim": 60,
+      "fala": "O segredo é preservar o total. Salve para revisar. A próxima questão vem aí.",
+      "desenho": "Igualdade dezoito vezes doze igual a vinte e quatro vezes nove e prato final."
+    }
+  ],
+  "versao": 2,
+  "leitura": "Enunciado completo, com números lidos por extenso; alternativas lidas na ordem original. Texto da banca preservado em src/questao.json."
+}

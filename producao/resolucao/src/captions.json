@@ -1,0 +1,2260 @@
+{
+  "A": {
+    "hook": [
+      {
+        "text": "Vamos",
+        "start": 0.151,
+        "end": 0.488
+      },
+      {
+        "text": "resolver",
+        "start": 0.534,
+        "end": 0.883
+      },
+      {
+        "text": "essa",
+        "start": 0.906,
+        "end": 1.045
+      },
+      {
+        "text": "questão",
+        "start": 1.092,
+        "end": 1.452
+      },
+      {
+        "text": "real",
+        "start": 1.486,
+        "end": 1.626
+      },
+      {
+        "text": "de",
+        "start": 1.684,
+        "end": 1.777
+      },
+      {
+        "text": "concurso?",
+        "start": 1.823,
+        "end": 2.636
+      }
+    ],
+    "plano": [
+      {
+        "text": "Gerson",
+        "start": 0.291,
+        "end": 0.592
+      },
+      {
+        "text": "calculou",
+        "start": 0.616,
+        "end": 1.045
+      },
+      {
+        "text": "que",
+        "start": 1.068,
+        "end": 1.185
+      },
+      {
+        "text": "haveria",
+        "start": 1.208,
+        "end": 1.486
+      },
+      {
+        "text": "dezoito",
+        "start": 1.521,
+        "end": 1.87
+      },
+      {
+        "text": "pessoas",
+        "start": 1.939,
+        "end": 2.311
+      },
+      {
+        "text": "na",
+        "start": 2.357,
+        "end": 2.45
+      },
+      {
+        "text": "festa",
+        "start": 2.531,
+        "end": 2.775
+      },
+      {
+        "text": "de",
+        "start": 2.81,
+        "end": 2.88
+      },
+      {
+        "text": "aniversário",
+        "start": 2.903,
+        "end": 3.483
+      },
+      {
+        "text": "de",
+        "start": 3.518,
+        "end": 3.611
+      },
+      {
+        "text": "seu",
+        "start": 3.634,
+        "end": 3.785
+      },
+      {
+        "text": "filho",
+        "start": 3.832,
+        "end": 4.157
+      },
+      {
+        "text": "e",
+        "start": 4.203,
+        "end": 4.284
+      },
+      {
+        "text": "encomendou",
+        "start": 4.308,
+        "end": 4.76
+      },
+      {
+        "text": "salgadinhos",
+        "start": 4.818,
+        "end": 5.376
+      },
+      {
+        "text": "de",
+        "start": 5.411,
+        "end": 5.503
+      },
+      {
+        "text": "modo",
+        "start": 5.527,
+        "end": 5.759
+      },
+      {
+        "text": "que",
+        "start": 5.782,
+        "end": 5.898
+      },
+      {
+        "text": "havia",
+        "start": 5.945,
+        "end": 6.223
+      },
+      {
+        "text": "doze",
+        "start": 6.27,
+        "end": 6.514
+      },
+      {
+        "text": "salgadinhos",
+        "start": 6.595,
+        "end": 7.106
+      },
+      {
+        "text": "para",
+        "start": 7.14,
+        "end": 7.303
+      },
+      {
+        "text": "cada",
+        "start": 7.361,
+        "end": 7.582
+      },
+      {
+        "text": "pessoa.",
+        "start": 7.651,
+        "end": 8.313
+      }
+    ],
+    "chegada": [
+      {
+        "text": "De",
+        "start": 0.244,
+        "end": 0.372
+      },
+      {
+        "text": "fato,",
+        "start": 0.43,
+        "end": 0.976
+      },
+      {
+        "text": "estiveram",
+        "start": 1.01,
+        "end": 1.521
+      },
+      {
+        "text": "na",
+        "start": 1.544,
+        "end": 1.626
+      },
+      {
+        "text": "festa",
+        "start": 1.661,
+        "end": 1.928
+      },
+      {
+        "text": "vinte",
+        "start": 2.009,
+        "end": 2.322
+      },
+      {
+        "text": "e",
+        "start": 2.415,
+        "end": 2.462
+      },
+      {
+        "text": "quatro",
+        "start": 2.496,
+        "end": 2.88
+      },
+      {
+        "text": "pessoas,",
+        "start": 2.926,
+        "end": 3.565
+      },
+      {
+        "text": "e",
+        "start": 3.599,
+        "end": 3.669
+      },
+      {
+        "text": "Gerson",
+        "start": 3.692,
+        "end": 4.052
+      },
+      {
+        "text": "concluiu",
+        "start": 4.087,
+        "end": 4.563
+      },
+      {
+        "text": "que",
+        "start": 4.598,
+        "end": 4.726
+      },
+      {
+        "text": "a",
+        "start": 4.76,
+        "end": 4.784
+      },
+      {
+        "text": "quantidade",
+        "start": 4.83,
+        "end": 5.294
+      },
+      {
+        "text": "de",
+        "start": 5.329,
+        "end": 5.411
+      },
+      {
+        "text": "salgadinhos",
+        "start": 5.48,
+        "end": 6.003
+      },
+      {
+        "text": "encomendada",
+        "start": 6.026,
+        "end": 6.502
+      },
+      {
+        "text": "era",
+        "start": 6.525,
+        "end": 6.653
+      },
+      {
+        "text": "suficiente",
+        "start": 6.711,
+        "end": 7.303
+      },
+      {
+        "text": "para que",
+        "start": 7.349,
+        "end": 7.663
+      },
+      {
+        "text": "cada",
+        "start": 7.744,
+        "end": 7.953
+      },
+      {
+        "text": "pessoa",
+        "start": 8.023,
+        "end": 8.325
+      },
+      {
+        "text": "comesse:",
+        "start": 8.394,
+        "end": 9.01
+      },
+      {
+        "text": "dez,",
+        "start": 9.114,
+        "end": 9.428
+      },
+      {
+        "text": "nove,",
+        "start": 9.462,
+        "end": 9.869
+      },
+      {
+        "text": "oito,",
+        "start": 9.938,
+        "end": 10.519
+      },
+      {
+        "text": "sete",
+        "start": 10.577,
+        "end": 10.856
+      },
+      {
+        "text": "ou",
+        "start": 10.902,
+        "end": 10.925
+      },
+      {
+        "text": "seis",
+        "start": 11.007,
+        "end": 11.181
+      },
+      {
+        "text": "salgadinhos?",
+        "start": 11.204,
+        "end": 12.11
+      }
+    ],
+    "total": [
+      {
+        "text": "Primeiro,",
+        "start": 0.256,
+        "end": 0.848
+      },
+      {
+        "text": "descubra",
+        "start": 0.929,
+        "end": 1.347
+      },
+      {
+        "text": "o",
+        "start": 1.37,
+        "end": 1.405
+      },
+      {
+        "text": "total.",
+        "start": 1.428,
+        "end": 1.974
+      },
+      {
+        "text": "Dezoito",
+        "start": 2.288,
+        "end": 2.647
+      },
+      {
+        "text": "vezes",
+        "start": 2.682,
+        "end": 2.903
+      },
+      {
+        "text": "doze",
+        "start": 2.961,
+        "end": 3.181
+      },
+      {
+        "text": "dá",
+        "start": 3.216,
+        "end": 3.332
+      },
+      {
+        "text": "duzentos",
+        "start": 3.367,
+        "end": 3.878
+      },
+      {
+        "text": "e",
+        "start": 3.971,
+        "end": 4.017
+      },
+      {
+        "text": "dezesseis",
+        "start": 4.052,
+        "end": 4.493
+      },
+      {
+        "text": "salgadinhos.",
+        "start": 4.517,
+        "end": 5.445
+      },
+      {
+        "text": "Essa",
+        "start": 5.77,
+        "end": 5.968
+      },
+      {
+        "text": "é",
+        "start": 6.003,
+        "end": 6.038
+      },
+      {
+        "text": "a",
+        "start": 6.072,
+        "end": 6.096
+      },
+      {
+        "text": "quantidade",
+        "start": 6.13,
+        "end": 6.664
+      },
+      {
+        "text": "que",
+        "start": 6.688,
+        "end": 6.781
+      },
+      {
+        "text": "ele",
+        "start": 6.827,
+        "end": 6.955
+      },
+      {
+        "text": "tem.",
+        "start": 7.048,
+        "end": 7.466
+      }
+    ],
+    "divisao": [
+      {
+        "text": "Agora",
+        "start": 0.281,
+        "end": 0.525
+      },
+      {
+        "text": "divida",
+        "start": 0.558,
+        "end": 0.857
+      },
+      {
+        "text": "os",
+        "start": 0.891,
+        "end": 0.979
+      },
+      {
+        "text": "duzentos",
+        "start": 1.024,
+        "end": 1.523
+      },
+      {
+        "text": "e",
+        "start": 1.589,
+        "end": 1.645
+      },
+      {
+        "text": "dezesseis",
+        "start": 1.678,
+        "end": 2.111
+      },
+      {
+        "text": "salgadinhos",
+        "start": 2.155,
+        "end": 2.665
+      },
+      {
+        "text": "entre",
+        "start": 2.687,
+        "end": 2.876
+      },
+      {
+        "text": "as",
+        "start": 2.909,
+        "end": 2.976
+      },
+      {
+        "text": "vinte",
+        "start": 2.998,
+        "end": 3.308
+      },
+      {
+        "text": "e",
+        "start": 3.375,
+        "end": 3.43
+      },
+      {
+        "text": "quatro",
+        "start": 3.497,
+        "end": 3.807
+      },
+      {
+        "text": "pessoas.",
+        "start": 3.874,
+        "end": 4.606
+      },
+      {
+        "text": "Duzentos",
+        "start": 4.983,
+        "end": 5.46
+      },
+      {
+        "text": "e",
+        "start": 5.482,
+        "end": 5.515
+      },
+      {
+        "text": "dezesseis",
+        "start": 5.549,
+        "end": 5.97
+      },
+      {
+        "text": "dividido",
+        "start": 5.992,
+        "end": 6.347
+      },
+      {
+        "text": "por",
+        "start": 6.414,
+        "end": 6.536
+      },
+      {
+        "text": "vinte",
+        "start": 6.569,
+        "end": 6.802
+      },
+      {
+        "text": "e",
+        "start": 6.824,
+        "end": 6.857
+      },
+      {
+        "text": "quatro",
+        "start": 6.902,
+        "end": 7.168
+      },
+      {
+        "text": "é",
+        "start": 7.212,
+        "end": 7.234
+      },
+      {
+        "text": "nove.",
+        "start": 7.279,
+        "end": 7.778
+      },
+      {
+        "text": "Veja",
+        "start": 8.044,
+        "end": 8.288
+      },
+      {
+        "text": "o",
+        "start": 8.321,
+        "end": 8.354
+      },
+      {
+        "text": "prato:",
+        "start": 8.41,
+        "end": 8.809
+      },
+      {
+        "text": "três",
+        "start": 8.876,
+        "end": 9.086
+      },
+      {
+        "text": "fileiras",
+        "start": 9.131,
+        "end": 9.475
+      },
+      {
+        "text": "de",
+        "start": 9.497,
+        "end": 9.585
+      },
+      {
+        "text": "três.",
+        "start": 9.652,
+        "end": 10.229
+      },
+      {
+        "text": "Nove",
+        "start": 10.539,
+        "end": 10.75
+      },
+      {
+        "text": "para",
+        "start": 10.783,
+        "end": 10.938
+      },
+      {
+        "text": "cada",
+        "start": 11.016,
+        "end": 11.182
+      },
+      {
+        "text": "pessoa.",
+        "start": 11.238,
+        "end": 11.848
+      }
+    ],
+    "resposta": [
+      {
+        "text": "Mais",
+        "start": 0.279,
+        "end": 0.488
+      },
+      {
+        "text": "pessoas,",
+        "start": 0.534,
+        "end": 1.15
+      },
+      {
+        "text": "menos",
+        "start": 1.196,
+        "end": 1.452
+      },
+      {
+        "text": "salgadinhos",
+        "start": 1.475,
+        "end": 1.986
+      },
+      {
+        "text": "para",
+        "start": 2.02,
+        "end": 2.195
+      },
+      {
+        "text": "cada",
+        "start": 2.253,
+        "end": 2.438
+      },
+      {
+        "text": "uma.",
+        "start": 2.508,
+        "end": 2.984
+      },
+      {
+        "text": "Esse",
+        "start": 3.251,
+        "end": 3.425
+      },
+      {
+        "text": "é",
+        "start": 3.449,
+        "end": 3.472
+      },
+      {
+        "text": "o",
+        "start": 3.507,
+        "end": 3.541
+      },
+      {
+        "text": "raciocínio",
+        "start": 3.565,
+        "end": 4.122
+      },
+      {
+        "text": "da",
+        "start": 4.145,
+        "end": 4.215
+      },
+      {
+        "text": "proporcionalidade",
+        "start": 4.273,
+        "end": 5.132
+      },
+      {
+        "text": "inversa.",
+        "start": 5.155,
+        "end": 5.863
+      },
+      {
+        "text": "Alternativa",
+        "start": 6.119,
+        "end": 6.734
+      },
+      {
+        "text": "B:",
+        "start": 6.781,
+        "end": 7.013
+      },
+      {
+        "text": "nove",
+        "start": 7.14,
+        "end": 7.361
+      },
+      {
+        "text": "salgadinhos.",
+        "start": 7.396,
+        "end": 8.255
+      }
+    ],
+    "fecho": [
+      {
+        "text": "O",
+        "start": 0.314,
+        "end": 0.349
+      },
+      {
+        "text": "segredo",
+        "start": 0.395,
+        "end": 0.79
+      },
+      {
+        "text": "é",
+        "start": 0.836,
+        "end": 0.859
+      },
+      {
+        "text": "preservar",
+        "start": 0.894,
+        "end": 1.335
+      },
+      {
+        "text": "o",
+        "start": 1.382,
+        "end": 1.417
+      },
+      {
+        "text": "total.",
+        "start": 1.452,
+        "end": 2.079
+      },
+      {
+        "text": "Salve",
+        "start": 2.415,
+        "end": 2.717
+      },
+      {
+        "text": "para",
+        "start": 2.752,
+        "end": 2.891
+      },
+      {
+        "text": "revisar.",
+        "start": 2.938,
+        "end": 3.553
+      },
+      {
+        "text": "A",
+        "start": 3.901,
+        "end": 3.959
+      },
+      {
+        "text": "próxima",
+        "start": 4.029,
+        "end": 4.377
+      },
+      {
+        "text": "questão",
+        "start": 4.412,
+        "end": 4.726
+      },
+      {
+        "text": "vem",
+        "start": 4.749,
+        "end": 4.865
+      },
+      {
+        "text": "aí.",
+        "start": 4.9,
+        "end": 5.248
+      }
+    ]
+  },
+  "B": {
+    "hook": [
+      {
+        "text": "A",
+        "start": 0.291,
+        "end": 0.349
+      },
+      {
+        "text": "festa",
+        "start": 0.372,
+        "end": 0.65
+      },
+      {
+        "text": "lotou.",
+        "start": 0.697,
+        "end": 1.196
+      },
+      {
+        "text": "A",
+        "start": 1.591,
+        "end": 1.649
+      },
+      {
+        "text": "comida,",
+        "start": 1.707,
+        "end": 2.137
+      },
+      {
+        "text": "não.",
+        "start": 2.195,
+        "end": 2.578
+      }
+    ],
+    "plano": [
+      {
+        "text": "Gerson",
+        "start": 0.291,
+        "end": 0.592
+      },
+      {
+        "text": "calculou",
+        "start": 0.616,
+        "end": 1.045
+      },
+      {
+        "text": "que",
+        "start": 1.068,
+        "end": 1.185
+      },
+      {
+        "text": "haveria",
+        "start": 1.208,
+        "end": 1.486
+      },
+      {
+        "text": "dezoito",
+        "start": 1.521,
+        "end": 1.87
+      },
+      {
+        "text": "pessoas",
+        "start": 1.939,
+        "end": 2.311
+      },
+      {
+        "text": "na",
+        "start": 2.357,
+        "end": 2.45
+      },
+      {
+        "text": "festa",
+        "start": 2.531,
+        "end": 2.775
+      },
+      {
+        "text": "de",
+        "start": 2.81,
+        "end": 2.88
+      },
+      {
+        "text": "aniversário",
+        "start": 2.903,
+        "end": 3.483
+      },
+      {
+        "text": "de",
+        "start": 3.518,
+        "end": 3.611
+      },
+      {
+        "text": "seu",
+        "start": 3.634,
+        "end": 3.785
+      },
+      {
+        "text": "filho",
+        "start": 3.832,
+        "end": 4.157
+      },
+      {
+        "text": "e",
+        "start": 4.203,
+        "end": 4.284
+      },
+      {
+        "text": "encomendou",
+        "start": 4.308,
+        "end": 4.76
+      },
+      {
+        "text": "salgadinhos",
+        "start": 4.818,
+        "end": 5.376
+      },
+      {
+        "text": "de",
+        "start": 5.411,
+        "end": 5.503
+      },
+      {
+        "text": "modo",
+        "start": 5.527,
+        "end": 5.759
+      },
+      {
+        "text": "que",
+        "start": 5.782,
+        "end": 5.898
+      },
+      {
+        "text": "havia",
+        "start": 5.945,
+        "end": 6.223
+      },
+      {
+        "text": "doze",
+        "start": 6.27,
+        "end": 6.514
+      },
+      {
+        "text": "salgadinhos",
+        "start": 6.595,
+        "end": 7.106
+      },
+      {
+        "text": "para",
+        "start": 7.14,
+        "end": 7.303
+      },
+      {
+        "text": "cada",
+        "start": 7.361,
+        "end": 7.582
+      },
+      {
+        "text": "pessoa.",
+        "start": 7.651,
+        "end": 8.313
+      }
+    ],
+    "chegada": [
+      {
+        "text": "De",
+        "start": 0.244,
+        "end": 0.372
+      },
+      {
+        "text": "fato,",
+        "start": 0.43,
+        "end": 0.976
+      },
+      {
+        "text": "estiveram",
+        "start": 1.01,
+        "end": 1.521
+      },
+      {
+        "text": "na",
+        "start": 1.544,
+        "end": 1.626
+      },
+      {
+        "text": "festa",
+        "start": 1.661,
+        "end": 1.928
+      },
+      {
+        "text": "vinte",
+        "start": 2.009,
+        "end": 2.322
+      },
+      {
+        "text": "e",
+        "start": 2.415,
+        "end": 2.462
+      },
+      {
+        "text": "quatro",
+        "start": 2.496,
+        "end": 2.88
+      },
+      {
+        "text": "pessoas,",
+        "start": 2.926,
+        "end": 3.565
+      },
+      {
+        "text": "e",
+        "start": 3.599,
+        "end": 3.669
+      },
+      {
+        "text": "Gerson",
+        "start": 3.692,
+        "end": 4.052
+      },
+      {
+        "text": "concluiu",
+        "start": 4.087,
+        "end": 4.563
+      },
+      {
+        "text": "que",
+        "start": 4.598,
+        "end": 4.726
+      },
+      {
+        "text": "a",
+        "start": 4.76,
+        "end": 4.784
+      },
+      {
+        "text": "quantidade",
+        "start": 4.83,
+        "end": 5.294
+      },
+      {
+        "text": "de",
+        "start": 5.329,
+        "end": 5.411
+      },
+      {
+        "text": "salgadinhos",
+        "start": 5.48,
+        "end": 6.003
+      },
+      {
+        "text": "encomendada",
+        "start": 6.026,
+        "end": 6.502
+      },
+      {
+        "text": "era",
+        "start": 6.525,
+        "end": 6.653
+      },
+      {
+        "text": "suficiente",
+        "start": 6.711,
+        "end": 7.303
+      },
+      {
+        "text": "para que",
+        "start": 7.349,
+        "end": 7.663
+      },
+      {
+        "text": "cada",
+        "start": 7.744,
+        "end": 7.953
+      },
+      {
+        "text": "pessoa",
+        "start": 8.023,
+        "end": 8.325
+      },
+      {
+        "text": "comesse:",
+        "start": 8.394,
+        "end": 9.01
+      },
+      {
+        "text": "dez,",
+        "start": 9.114,
+        "end": 9.428
+      },
+      {
+        "text": "nove,",
+        "start": 9.462,
+        "end": 9.869
+      },
+      {
+        "text": "oito,",
+        "start": 9.938,
+        "end": 10.519
+      },
+      {
+        "text": "sete",
+        "start": 10.577,
+        "end": 10.856
+      },
+      {
+        "text": "ou",
+        "start": 10.902,
+        "end": 10.925
+      },
+      {
+        "text": "seis",
+        "start": 11.007,
+        "end": 11.181
+      },
+      {
+        "text": "salgadinhos?",
+        "start": 11.204,
+        "end": 12.11
+      }
+    ],
+    "total": [
+      {
+        "text": "Primeiro,",
+        "start": 0.256,
+        "end": 0.848
+      },
+      {
+        "text": "descubra",
+        "start": 0.929,
+        "end": 1.347
+      },
+      {
+        "text": "o",
+        "start": 1.37,
+        "end": 1.405
+      },
+      {
+        "text": "total.",
+        "start": 1.428,
+        "end": 1.974
+      },
+      {
+        "text": "Dezoito",
+        "start": 2.288,
+        "end": 2.647
+      },
+      {
+        "text": "vezes",
+        "start": 2.682,
+        "end": 2.903
+      },
+      {
+        "text": "doze",
+        "start": 2.961,
+        "end": 3.181
+      },
+      {
+        "text": "dá",
+        "start": 3.216,
+        "end": 3.332
+      },
+      {
+        "text": "duzentos",
+        "start": 3.367,
+        "end": 3.878
+      },
+      {
+        "text": "e",
+        "start": 3.971,
+        "end": 4.017
+      },
+      {
+        "text": "dezesseis",
+        "start": 4.052,
+        "end": 4.493
+      },
+      {
+        "text": "salgadinhos.",
+        "start": 4.517,
+        "end": 5.445
+      },
+      {
+        "text": "Essa",
+        "start": 5.77,
+        "end": 5.968
+      },
+      {
+        "text": "é",
+        "start": 6.003,
+        "end": 6.038
+      },
+      {
+        "text": "a",
+        "start": 6.072,
+        "end": 6.096
+      },
+      {
+        "text": "quantidade",
+        "start": 6.13,
+        "end": 6.664
+      },
+      {
+        "text": "que",
+        "start": 6.688,
+        "end": 6.781
+      },
+      {
+        "text": "ele",
+        "start": 6.827,
+        "end": 6.955
+      },
+      {
+        "text": "tem.",
+        "start": 7.048,
+        "end": 7.466
+      }
+    ],
+    "divisao": [
+      {
+        "text": "Agora",
+        "start": 0.281,
+        "end": 0.525
+      },
+      {
+        "text": "divida",
+        "start": 0.558,
+        "end": 0.857
+      },
+      {
+        "text": "os",
+        "start": 0.891,
+        "end": 0.979
+      },
+      {
+        "text": "duzentos",
+        "start": 1.024,
+        "end": 1.523
+      },
+      {
+        "text": "e",
+        "start": 1.589,
+        "end": 1.645
+      },
+      {
+        "text": "dezesseis",
+        "start": 1.678,
+        "end": 2.111
+      },
+      {
+        "text": "salgadinhos",
+        "start": 2.155,
+        "end": 2.665
+      },
+      {
+        "text": "entre",
+        "start": 2.687,
+        "end": 2.876
+      },
+      {
+        "text": "as",
+        "start": 2.909,
+        "end": 2.976
+      },
+      {
+        "text": "vinte",
+        "start": 2.998,
+        "end": 3.308
+      },
+      {
+        "text": "e",
+        "start": 3.375,
+        "end": 3.43
+      },
+      {
+        "text": "quatro",
+        "start": 3.497,
+        "end": 3.807
+      },
+      {
+        "text": "pessoas.",
+        "start": 3.874,
+        "end": 4.606
+      },
+      {
+        "text": "Duzentos",
+        "start": 4.983,
+        "end": 5.46
+      },
+      {
+        "text": "e",
+        "start": 5.482,
+        "end": 5.515
+      },
+      {
+        "text": "dezesseis",
+        "start": 5.549,
+        "end": 5.97
+      },
+      {
+        "text": "dividido",
+        "start": 5.992,
+        "end": 6.347
+      },
+      {
+        "text": "por",
+        "start": 6.414,
+        "end": 6.536
+      },
+      {
+        "text": "vinte",
+        "start": 6.569,
+        "end": 6.802
+      },
+      {
+        "text": "e",
+        "start": 6.824,
+        "end": 6.857
+      },
+      {
+        "text": "quatro",
+        "start": 6.902,
+        "end": 7.168
+      },
+      {
+        "text": "é",
+        "start": 7.212,
+        "end": 7.234
+      },
+      {
+        "text": "nove.",
+        "start": 7.279,
+        "end": 7.778
+      },
+      {
+        "text": "Veja",
+        "start": 8.044,
+        "end": 8.288
+      },
+      {
+        "text": "o",
+        "start": 8.321,
+        "end": 8.354
+      },
+      {
+        "text": "prato:",
+        "start": 8.41,
+        "end": 8.809
+      },
+      {
+        "text": "três",
+        "start": 8.876,
+        "end": 9.086
+      },
+      {
+        "text": "fileiras",
+        "start": 9.131,
+        "end": 9.475
+      },
+      {
+        "text": "de",
+        "start": 9.497,
+        "end": 9.585
+      },
+      {
+        "text": "três.",
+        "start": 9.652,
+        "end": 10.229
+      },
+      {
+        "text": "Nove",
+        "start": 10.539,
+        "end": 10.75
+      },
+      {
+        "text": "para",
+        "start": 10.783,
+        "end": 10.938
+      },
+      {
+        "text": "cada",
+        "start": 11.016,
+        "end": 11.182
+      },
+      {
+        "text": "pessoa.",
+        "start": 11.238,
+        "end": 11.848
+      }
+    ],
+    "resposta": [
+      {
+        "text": "Mais",
+        "start": 0.279,
+        "end": 0.488
+      },
+      {
+        "text": "pessoas,",
+        "start": 0.534,
+        "end": 1.15
+      },
+      {
+        "text": "menos",
+        "start": 1.196,
+        "end": 1.452
+      },
+      {
+        "text": "salgadinhos",
+        "start": 1.475,
+        "end": 1.986
+      },
+      {
+        "text": "para",
+        "start": 2.02,
+        "end": 2.195
+      },
+      {
+        "text": "cada",
+        "start": 2.253,
+        "end": 2.438
+      },
+      {
+        "text": "uma.",
+        "start": 2.508,
+        "end": 2.984
+      },
+      {
+        "text": "Esse",
+        "start": 3.251,
+        "end": 3.425
+      },
+      {
+        "text": "é",
+        "start": 3.449,
+        "end": 3.472
+      },
+      {
+        "text": "o",
+        "start": 3.507,
+        "end": 3.541
+      },
+      {
+        "text": "raciocínio",
+        "start": 3.565,
+        "end": 4.122
+      },
+      {
+        "text": "da",
+        "start": 4.145,
+        "end": 4.215
+      },
+      {
+        "text": "proporcionalidade",
+        "start": 4.273,
+        "end": 5.132
+      },
+      {
+        "text": "inversa.",
+        "start": 5.155,
+        "end": 5.863
+      },
+      {
+        "text": "Alternativa",
+        "start": 6.119,
+        "end": 6.734
+      },
+      {
+        "text": "B:",
+        "start": 6.781,
+        "end": 7.013
+      },
+      {
+        "text": "nove",
+        "start": 7.14,
+        "end": 7.361
+      },
+      {
+        "text": "salgadinhos.",
+        "start": 7.396,
+        "end": 8.255
+      }
+    ],
+    "fecho": [
+      {
+        "text": "O",
+        "start": 0.314,
+        "end": 0.349
+      },
+      {
+        "text": "segredo",
+        "start": 0.395,
+        "end": 0.79
+      },
+      {
+        "text": "é",
+        "start": 0.836,
+        "end": 0.859
+      },
+      {
+        "text": "preservar",
+        "start": 0.894,
+        "end": 1.335
+      },
+      {
+        "text": "o",
+        "start": 1.382,
+        "end": 1.417
+      },
+      {
+        "text": "total.",
+        "start": 1.452,
+        "end": 2.079
+      },
+      {
+        "text": "Salve",
+        "start": 2.415,
+        "end": 2.717
+      },
+      {
+        "text": "para",
+        "start": 2.752,
+        "end": 2.891
+      },
+      {
+        "text": "revisar.",
+        "start": 2.938,
+        "end": 3.553
+      },
+      {
+        "text": "A",
+        "start": 3.901,
+        "end": 3.959
+      },
+      {
+        "text": "próxima",
+        "start": 4.029,
+        "end": 4.377
+      },
+      {
+        "text": "questão",
+        "start": 4.412,
+        "end": 4.726
+      },
+      {
+        "text": "vem",
+        "start": 4.749,
+        "end": 4.865
+      },
+      {
+        "text": "aí.",
+        "start": 4.9,
+        "end": 5.248
+      }
+    ]
+  },
+  "C": {
+    "hook": [
+      {
+        "text": "Mais",
+        "start": 0.288,
+        "end": 0.518
+      },
+      {
+        "text": "convidados.",
+        "start": 0.54,
+        "end": 1.493
+      },
+      {
+        "text": "Dá",
+        "start": 1.745,
+        "end": 1.883
+      },
+      {
+        "text": "pra",
+        "start": 1.918,
+        "end": 2.021
+      },
+      {
+        "text": "todo",
+        "start": 2.055,
+        "end": 2.204
+      },
+      {
+        "text": "mundo?",
+        "start": 2.273,
+        "end": 2.813
+      }
+    ],
+    "plano": [
+      {
+        "text": "Gerson",
+        "start": 0.291,
+        "end": 0.592
+      },
+      {
+        "text": "calculou",
+        "start": 0.616,
+        "end": 1.045
+      },
+      {
+        "text": "que",
+        "start": 1.068,
+        "end": 1.185
+      },
+      {
+        "text": "haveria",
+        "start": 1.208,
+        "end": 1.486
+      },
+      {
+        "text": "dezoito",
+        "start": 1.521,
+        "end": 1.87
+      },
+      {
+        "text": "pessoas",
+        "start": 1.939,
+        "end": 2.311
+      },
+      {
+        "text": "na",
+        "start": 2.357,
+        "end": 2.45
+      },
+      {
+        "text": "festa",
+        "start": 2.531,
+        "end": 2.775
+      },
+      {
+        "text": "de",
+        "start": 2.81,
+        "end": 2.88
+      },
+      {
+        "text": "aniversário",
+        "start": 2.903,
+        "end": 3.483
+      },
+      {
+        "text": "de",
+        "start": 3.518,
+        "end": 3.611
+      },
+      {
+        "text": "seu",
+        "start": 3.634,
+        "end": 3.785
+      },
+      {
+        "text": "filho",
+        "start": 3.832,
+        "end": 4.157
+      },
+      {
+        "text": "e",
+        "start": 4.203,
+        "end": 4.284
+      },
+      {
+        "text": "encomendou",
+        "start": 4.308,
+        "end": 4.76
+      },
+      {
+        "text": "salgadinhos",
+        "start": 4.818,
+        "end": 5.376
+      },
+      {
+        "text": "de",
+        "start": 5.411,
+        "end": 5.503
+      },
+      {
+        "text": "modo",
+        "start": 5.527,
+        "end": 5.759
+      },
+      {
+        "text": "que",
+        "start": 5.782,
+        "end": 5.898
+      },
+      {
+        "text": "havia",
+        "start": 5.945,
+        "end": 6.223
+      },
+      {
+        "text": "doze",
+        "start": 6.27,
+        "end": 6.514
+      },
+      {
+        "text": "salgadinhos",
+        "start": 6.595,
+        "end": 7.106
+      },
+      {
+        "text": "para",
+        "start": 7.14,
+        "end": 7.303
+      },
+      {
+        "text": "cada",
+        "start": 7.361,
+        "end": 7.582
+      },
+      {
+        "text": "pessoa.",
+        "start": 7.651,
+        "end": 8.313
+      }
+    ],
+    "chegada": [
+      {
+        "text": "De",
+        "start": 0.244,
+        "end": 0.372
+      },
+      {
+        "text": "fato,",
+        "start": 0.43,
+        "end": 0.976
+      },
+      {
+        "text": "estiveram",
+        "start": 1.01,
+        "end": 1.521
+      },
+      {
+        "text": "na",
+        "start": 1.544,
+        "end": 1.626
+      },
+      {
+        "text": "festa",
+        "start": 1.661,
+        "end": 1.928
+      },
+      {
+        "text": "vinte",
+        "start": 2.009,
+        "end": 2.322
+      },
+      {
+        "text": "e",
+        "start": 2.415,
+        "end": 2.462
+      },
+      {
+        "text": "quatro",
+        "start": 2.496,
+        "end": 2.88
+      },
+      {
+        "text": "pessoas,",
+        "start": 2.926,
+        "end": 3.565
+      },
+      {
+        "text": "e",
+        "start": 3.599,
+        "end": 3.669
+      },
+      {
+        "text": "Gerson",
+        "start": 3.692,
+        "end": 4.052
+      },
+      {
+        "text": "concluiu",
+        "start": 4.087,
+        "end": 4.563
+      },
+      {
+        "text": "que",
+        "start": 4.598,
+        "end": 4.726
+      },
+      {
+        "text": "a",
+        "start": 4.76,
+        "end": 4.784
+      },
+      {
+        "text": "quantidade",
+        "start": 4.83,
+        "end": 5.294
+      },
+      {
+        "text": "de",
+        "start": 5.329,
+        "end": 5.411
+      },
+      {
+        "text": "salgadinhos",
+        "start": 5.48,
+        "end": 6.003
+      },
+      {
+        "text": "encomendada",
+        "start": 6.026,
+        "end": 6.502
+      },
+      {
+        "text": "era",
+        "start": 6.525,
+        "end": 6.653
+      },
+      {
+        "text": "suficiente",
+        "start": 6.711,
+        "end": 7.303
+      },
+      {
+        "text": "para que",
+        "start": 7.349,
+        "end": 7.663
+      },
+      {
+        "text": "cada",
+        "start": 7.744,
+        "end": 7.953
+      },
+      {
+        "text": "pessoa",
+        "start": 8.023,
+        "end": 8.325
+      },
+      {
+        "text": "comesse:",
+        "start": 8.394,
+        "end": 9.01
+      },
+      {
+        "text": "dez,",
+        "start": 9.114,
+        "end": 9.428
+      },
+      {
+        "text": "nove,",
+        "start": 9.462,
+        "end": 9.869
+      },
+      {
+        "text": "oito,",
+        "start": 9.938,
+        "end": 10.519
+      },
+      {
+        "text": "sete",
+        "start": 10.577,
+        "end": 10.856
+      },
+      {
+        "text": "ou",
+        "start": 10.902,
+        "end": 10.925
+      },
+      {
+        "text": "seis",
+        "start": 11.007,
+        "end": 11.181
+      },
+      {
+        "text": "salgadinhos?",
+        "start": 11.204,
+        "end": 12.11
+      }
+    ],
+    "total": [
+      {
+        "text": "Primeiro,",
+        "start": 0.256,
+        "end": 0.848
+      },
+      {
+        "text": "descubra",
+        "start": 0.929,
+        "end": 1.347
+      },
+      {
+        "text": "o",
+        "start": 1.37,
+        "end": 1.405
+      },
+      {
+        "text": "total.",
+        "start": 1.428,
+        "end": 1.974
+      },
+      {
+        "text": "Dezoito",
+        "start": 2.288,
+        "end": 2.647
+      },
+      {
+        "text": "vezes",
+        "start": 2.682,
+        "end": 2.903
+      },
+      {
+        "text": "doze",
+        "start": 2.961,
+        "end": 3.181
+      },
+      {
+        "text": "dá",
+        "start": 3.216,
+        "end": 3.332
+      },
+      {
+        "text": "duzentos",
+        "start": 3.367,
+        "end": 3.878
+      },
+      {
+        "text": "e",
+        "start": 3.971,
+        "end": 4.017
+      },
+      {
+        "text": "dezesseis",
+        "start": 4.052,
+        "end": 4.493
+      },
+      {
+        "text": "salgadinhos.",
+        "start": 4.517,
+        "end": 5.445
+      },
+      {
+        "text": "Essa",
+        "start": 5.77,
+        "end": 5.968
+      },
+      {
+        "text": "é",
+        "start": 6.003,
+        "end": 6.038
+      },
+      {
+        "text": "a",
+        "start": 6.072,
+        "end": 6.096
+      },
+      {
+        "text": "quantidade",
+        "start": 6.13,
+        "end": 6.664
+      },
+      {
+        "text": "que",
+        "start": 6.688,
+        "end": 6.781
+      },
+      {
+        "text": "ele",
+        "start": 6.827,
+        "end": 6.955
+      },
+      {
+        "text": "tem.",
+        "start": 7.048,
+        "end": 7.466
+      }
+    ],
+    "divisao": [
+      {
+        "text": "Agora",
+        "start": 0.281,
+        "end": 0.525
+      },
+      {
+        "text": "divida",
+        "start": 0.558,
+        "end": 0.857
+      },
+      {
+        "text": "os",
+        "start": 0.891,
+        "end": 0.979
+      },
+      {
+        "text": "duzentos",
+        "start": 1.024,
+        "end": 1.523
+      },
+      {
+        "text": "e",
+        "start": 1.589,
+        "end": 1.645
+      },
+      {
+        "text": "dezesseis",
+        "start": 1.678,
+        "end": 2.111
+      },
+      {
+        "text": "salgadinhos",
+        "start": 2.155,
+        "end": 2.665
+      },
+      {
+        "text": "entre",
+        "start": 2.687,
+        "end": 2.876
+      },
+      {
+        "text": "as",
+        "start": 2.909,
+        "end": 2.976
+      },
+      {
+        "text": "vinte",
+        "start": 2.998,
+        "end": 3.308
+      },
+      {
+        "text": "e",
+        "start": 3.375,
+        "end": 3.43
+      },
+      {
+        "text": "quatro",
+        "start": 3.497,
+        "end": 3.807
+      },
+      {
+        "text": "pessoas.",
+        "start": 3.874,
+        "end": 4.606
+      },
+      {
+        "text": "Duzentos",
+        "start": 4.983,
+        "end": 5.46
+      },
+      {
+        "text": "e",
+        "start": 5.482,
+        "end": 5.515
+      },
+      {
+        "text": "dezesseis",
+        "start": 5.549,
+        "end": 5.97
+      },
+      {
+        "text": "dividido",
+        "start": 5.992,
+        "end": 6.347
+      },
+      {
+        "text": "por",
+        "start": 6.414,
+        "end": 6.536
+      },
+      {
+        "text": "vinte",
+        "start": 6.569,
+        "end": 6.802
+      },
+      {
+        "text": "e",
+        "start": 6.824,
+        "end": 6.857
+      },
+      {
+        "text": "quatro",
+        "start": 6.902,
+        "end": 7.168
+      },
+      {
+        "text": "é",
+        "start": 7.212,
+        "end": 7.234
+      },
+      {
+        "text": "nove.",
+        "start": 7.279,
+        "end": 7.778
+      },
+      {
+        "text": "Veja",
+        "start": 8.044,
+        "end": 8.288
+      },
+      {
+        "text": "o",
+        "start": 8.321,
+        "end": 8.354
+      },
+      {
+        "text": "prato:",
+        "start": 8.41,
+        "end": 8.809
+      },
+      {
+        "text": "três",
+        "start": 8.876,
+        "end": 9.086
+      },
+      {
+        "text": "fileiras",
+        "start": 9.131,
+        "end": 9.475
+      },
+      {
+        "text": "de",
+        "start": 9.497,
+        "end": 9.585
+      },
+      {
+        "text": "três.",
+        "start": 9.652,
+        "end": 10.229
+      },
+      {
+        "text": "Nove",
+        "start": 10.539,
+        "end": 10.75
+      },
+      {
+        "text": "para",
+        "start": 10.783,
+        "end": 10.938
+      },
+      {
+        "text": "cada",
+        "start": 11.016,
+        "end": 11.182
+      },
+      {
+        "text": "pessoa.",
+        "start": 11.238,
+        "end": 11.848
+      }
+    ],
+    "resposta": [
+      {
+        "text": "Mais",
+        "start": 0.279,
+        "end": 0.488
+      },
+      {
+        "text": "pessoas,",
+        "start": 0.534,
+        "end": 1.15
+      },
+      {
+        "text": "menos",
+        "start": 1.196,
+        "end": 1.452
+      },
+      {
+        "text": "salgadinhos",
+        "start": 1.475,
+        "end": 1.986
+      },
+      {
+        "text": "para",
+        "start": 2.02,
+        "end": 2.195
+      },
+      {
+        "text": "cada",
+        "start": 2.253,
+        "end": 2.438
+      },
+      {
+        "text": "uma.",
+        "start": 2.508,
+        "end": 2.984
+      },
+      {
+        "text": "Esse",
+        "start": 3.251,
+        "end": 3.425
+      },
+      {
+        "text": "é",
+        "start": 3.449,
+        "end": 3.472
+      },
+      {
+        "text": "o",
+        "start": 3.507,
+        "end": 3.541
+      },
+      {
+        "text": "raciocínio",
+        "start": 3.565,
+        "end": 4.122
+      },
+      {
+        "text": "da",
+        "start": 4.145,
+        "end": 4.215
+      },
+      {
+        "text": "proporcionalidade",
+        "start": 4.273,
+        "end": 5.132
+      },
+      {
+        "text": "inversa.",
+        "start": 5.155,
+        "end": 5.863
+      },
+      {
+        "text": "Alternativa",
+        "start": 6.119,
+        "end": 6.734
+      },
+      {
+        "text": "B:",
+        "start": 6.781,
+        "end": 7.013
+      },
+      {
+        "text": "nove",
+        "start": 7.14,
+        "end": 7.361
+      },
+      {
+        "text": "salgadinhos.",
+        "start": 7.396,
+        "end": 8.255
+      }
+    ],
+    "fecho": [
+      {
+        "text": "O",
+        "start": 0.314,
+        "end": 0.349
+      },
+      {
+        "text": "segredo",
+        "start": 0.395,
+        "end": 0.79
+      },
+      {
+        "text": "é",
+        "start": 0.836,
+        "end": 0.859
+      },
+      {
+        "text": "preservar",
+        "start": 0.894,
+        "end": 1.335
+      },
+      {
+        "text": "o",
+        "start": 1.382,
+        "end": 1.417
+      },
+      {
+        "text": "total.",
+        "start": 1.452,
+        "end": 2.079
+      },
+      {
+        "text": "Salve",
+        "start": 2.415,
+        "end": 2.717
+      },
+      {
+        "text": "para",
+        "start": 2.752,
+        "end": 2.891
+      },
+      {
+        "text": "revisar.",
+        "start": 2.938,
+        "end": 3.553
+      },
+      {
+        "text": "A",
+        "start": 3.901,
+        "end": 3.959
+      },
+      {
+        "text": "próxima",
+        "start": 4.029,
+        "end": 4.377
+      },
+      {
+        "text": "questão",
+        "start": 4.412,
+        "end": 4.726
+      },
+      {
+        "text": "vem",
+        "start": 4.749,
+        "end": 4.865
+      },
+      {
+        "text": "aí.",
+        "start": 4.9,
+        "end": 5.248
+      }
+    ]
+  }
+}
